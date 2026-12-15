@@ -188,6 +188,21 @@ select{border-radius:3px}
  .hero-reference .brand-art{aspect-ratio:4/3}
 }
 
+
+/* Final portrait size adjustment */
+.hero-reference .hero-inner{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,3vw,48px)}
+.hero-reference .hero-photo{width:min(100%,580px);justify-self:center}
+.hero-reference .brand-art{aspect-ratio:4/3}
+.hero-reference .brand-art .role-image{width:100%;height:100%;object-fit:contain;object-position:center}
+@media(min-width:761px){
+ .hero-reference .hero-inner{grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr)}
+ .hero-reference .hero-photo{width:min(100%,580px)}
+}
+@media(max-width:760px){
+ .hero-reference .hero-inner{grid-template-columns:1fr}
+ .hero-reference .hero-photo{width:min(100%,560px)}
+}
+
 </style>
 </head>
 <body>
