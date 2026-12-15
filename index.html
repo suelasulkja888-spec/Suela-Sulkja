@@ -197,6 +197,70 @@ select{border-radius:3px}
 @media(max-width:1050px){.nav{gap:14px}.quick-contact{order:2;margin-left:0}.nav .links{order:3;width:100%;overflow-x:auto}.nav select{order:4}.hero-inner{grid-template-columns:minmax(0,1fr) minmax(360px,460px);gap:34px}.hero-photo{max-width:460px}}
 @media(max-width:760px){.nav{padding:12px 18px}.quick-contact{width:100%;order:2;justify-content:flex-start;gap:22px}.nav .links{order:3}.nav select{order:4}.hero-inner{grid-template-columns:1fr;padding:42px 22px 58px;gap:32px}.hero-photo{justify-self:center;width:min(100%,560px);max-width:none}.hero-copy{padding-left:18px}.hero h1{font-size:clamp(43px,11vw,64px)}.hero-tagline{font-size:15px}.hero-services li{font-size:14px}.section{padding:58px 0}}
 @media(max-width:420px){.quick-contact{gap:16px}.quick-contact a{font-size:8px;letter-spacing:1px}.hero-inner{padding-left:17px;padding-right:17px}.hero-photo{padding:6px}}
+
+/* Simple, restrained professional layout */
+:root{--navy:#17263b;--navy2:#223650;--gold:#b99b68;--paper:#fff;--ink:#263244;--muted:#687386}
+body{background:#fff;color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.65}
+.top{background:#fff;color:var(--navy);border-bottom:1px solid #e8e5df;box-shadow:none}
+.top-contact{max-width:1180px;border-bottom:1px solid #eeece7;padding:9px 26px}
+.top-contact a{color:#34445a;font-size:10px}
+.top-contact-label,.top-contact-icon{color:#9a7b4c}
+.top-contact-value{color:#34445a}
+.nav{max-width:1180px;padding:12px 26px}
+.monogram{border:1px solid #c7b18a;color:#9a7b4c;border-radius:0;box-shadow:none}
+.brand strong{color:#1b2a40;font-family:Georgia,serif;letter-spacing:1.8px}
+.brand small{color:#687386}
+.links{gap:17px}
+.links a{color:#34445a;font-size:11px}
+.links a:after{display:none}
+select{background:#fff;color:#34445a;border:1px solid #ded8cd;border-radius:0}
+.hero.hero-reference{background:#f7f6f3;color:#253247;min-height:0}
+.hero.hero-reference:before,.hero.hero-reference:after,.hero:after{display:none}
+.hero-reference .hero-inner{max-width:1180px;grid-template-columns:minmax(0,1fr) minmax(380px,500px);gap:64px;padding:58px 26px 50px}
+.hero-reference .hero-photo{width:100%;max-width:500px;padding:0;border:0;background:transparent;box-shadow:none}
+.hero-reference .hero-photo:before,.hero-reference .hero-photo:after{display:none}
+.hero-reference .brand-art{aspect-ratio:4/3;background:#efede8;overflow:hidden}
+.hero-reference .brand-art .role-image{object-fit:contain;object-position:center;width:100%;height:100%;background:#efede8;filter:none}
+.hero-reference .hero-copy{padding:0 0 0 4px;max-width:620px}
+.hero-emblem{display:none}
+.hero-reference .eyebrow{text-align:left;color:#92774d;font-size:10px;letter-spacing:2px}
+.hero-reference .hero-name{text-align:left;color:#1b2a40;text-shadow:none;font-family:Georgia,serif;font-weight:500;font-size:clamp(42px,5vw,66px);letter-spacing:.3px;margin:12px 0 5px}
+.hero-profession{text-align:left;color:#647184;font:600 12px/1.5 Arial,sans-serif;letter-spacing:1.3px}
+.hero-reference .hero-tagline{text-align:left;color:#455368;font:17px/1.7 Arial,sans-serif;margin:20px 0;max-width:560px}
+.hero-services{margin:20px 0 10px;gap:8px}
+.hero-services li{grid-template-columns:22px minmax(0,1fr);gap:10px;color:#34445a;padding:7px 0;border-bottom:1px solid #e6e2da}
+.service-symbol{font-size:18px;color:#9a7b4c}
+.hero-services strong{font:600 14px/1.4 Arial,sans-serif;color:#24344a}
+.hero-services small{font:12px/1.5 Arial,sans-serif;color:#687386}
+.hero-reference .cta{display:inline-flex;width:auto;margin:18px 0 0;background:#1c2c43;color:#fff;border:1px solid #1c2c43;border-radius:0;box-shadow:none;padding:12px 20px;font-size:10px}
+.hero-reference .cta:hover{background:#fff;color:#1c2c43}
+.hero-ribbon{border:0;margin-top:24px;padding:12px 0 0;color:#788396;font:600 10px/1.5 Arial,sans-serif;letter-spacing:1px}
+.hero-ribbon i{color:#b99b68}
+.section{max-width:1180px;margin:0 auto;padding:64px 26px;border-bottom:1px solid #eeece7;background:#fff!important}
+.section-head{grid-template-columns:160px minmax(0,1fr);gap:34px}
+.kicker{color:#987c50}
+.section h2{font-family:Georgia,serif;color:#1b2a40;font-size:clamp(28px,3vw,38px)}
+.section p{color:#536174;font-size:15px;line-height:1.8}
+.card{background:#fff;border:1px solid #e9e6df;border-top:2px solid #c7b18a;border-radius:0;box-shadow:none;padding:22px}
+.card:hover{transform:none;box-shadow:none}
+.card:after{display:none}
+.card h3{font-family:Georgia,serif;color:#26364d}
+.principle{background:#fff;border:0;border-bottom:1px solid #e9e6df;border-radius:0}
+.courts{background:#f4f3ef;color:#26364d;padding:60px 26px}
+.courts h2{color:#1b2a40;font-family:Georgia,serif}
+.courts-intro,.court-card p{color:#5d6979}
+.court-card{background:#fff;border:1px solid #e6e1d7;border-radius:0}
+.court-card h3{color:#26364d}
+.court-mark{color:#9a7b4c}
+.contact{background:#1b2a40;padding:56px max(26px,calc((100% - 1128px)/2))}
+.contact h2{font-family:Georgia,serif}
+.contact-row>div{border-left:1px solid rgba(255,255,255,.22)}
+footer{background:#142136}
+.whatsapp-float{border-radius:2px;background:#1b5a49;box-shadow:none}
+.back-to-top{border-radius:2px;box-shadow:none}
+.quick-contact{display:none!important}
+@media(max-width:850px){.hero-reference .hero-inner{grid-template-columns:1fr;gap:28px;padding:34px 22px}.hero-reference .hero-photo{grid-row:1;width:min(100%,520px);justify-self:center}.hero-reference .hero-copy{grid-row:2}.hero-reference .hero-name,.hero-reference .eyebrow,.hero-profession,.hero-reference .hero-tagline{text-align:left}.hero-reference .hero-ribbon{grid-row:3}.section{padding:48px 22px}.section-head{grid-template-columns:1fr;gap:8px}}
+@media(max-width:520px){.top-contact{gap:10px}.top-contact-value{font-size:9px}.nav{padding:10px 16px}.hero-reference .hero-inner{padding:28px 17px}.hero-reference .hero-photo{width:min(100%,420px)}.hero-reference .hero-name{font-size:43px}.hero-reference .hero-tagline{font-size:15px}.hero-ribbon{font-size:9px}.section{padding:44px 17px}}
 </style>
 </head>
 <body>
@@ -210,7 +274,6 @@ select{border-radius:3px}
 <a href="https://www.instagram.com/law8882027/" target="_blank" rel="noopener noreferrer" aria-label="Hap Instagram"><span class="top-contact-icon">◎</span><span class="top-contact-label">INSTAGRAM</span><span class="top-contact-value">@law8882027</span></a>
 </div>
 <nav class="nav" aria-label="Main navigation">
-<div class="quick-contact" aria-label="Kontakt i shpejtë"><a href="mailto:suelasulkja888@gmail.com">EMAIL</a><a href="https://wa.me/355697620063" target="_blank" rel="noopener noreferrer">WHATSAPP</a><a href="https://www.instagram.com/law8882027/" target="_blank" rel="noopener noreferrer">INSTAGRAM</a></div>
 <a class="brand" href="#home"><span class="monogram">S.S.</span><span><strong>SUELA SULKJA</strong><small data-i18n="role">Attorney at Law & Mediator</small></span></a>
 <div class="links"><a href="#profile" data-i18n="navProfile">Profili</a><a href="#experience">Përvoja</a><a href="#training">Trajnimet</a><a href="#expertise" data-i18n="navExpertise">Fushat</a><a href="#services" data-i18n="navServices">Shërbimet</a><a href="#fees" data-i18n="navFees">Pagesa</a><a href="#consultation">Konsulenca</a><a href="#mediation">Ndërmjetësimi</a><a href="#principles" data-i18n="navPrinciples">Parimet</a><a href="#courts" data-i18n="navCourts">Evropa</a><a href="#contact" data-i18n="navContact">Kontakti</a><a class="social-link" href="https://www.instagram.com/law8882027/" target="_blank" rel="noopener noreferrer" aria-label="Instagram – Suela Sulkja">Instagram ↗</a></div>
 <select id="language" aria-label="Choose language"><option value="sq">Shqip</option><option value="en">English</option><option value="it">Italiano</option><option value="fr">Français</option><option value="de">Deutsch</option></select>
