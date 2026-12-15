@@ -203,6 +203,20 @@ select{border-radius:3px}
  .hero-reference .hero-photo{width:min(100%,560px)}
 }
 
+
+/* Final positioning and emblem refinement */
+.hero-reference .hero-photo{transform:translateY(-16px)}
+.hero-reference .hero-emblem{width:108px;height:94px;margin:0 auto 12px}
+.hero-reference .hero-emblem svg{display:block;width:100%;height:100%}
+@media(max-width:760px){
+ .hero-reference .hero-photo{transform:translateY(-10px)}
+ .hero-reference .hero-emblem{width:96px;height:84px}
+}
+@media(max-width:420px){
+ .hero-reference .hero-photo{transform:translateY(-8px)}
+ .hero-reference .hero-emblem{width:86px;height:76px}
+}
+
 </style>
 </head>
 <body>
@@ -224,7 +238,7 @@ select{border-radius:3px}
 <img class="role-image" src="suela-portrait-original.webp" alt="Fotografia origjinale profesionale e Suela Sulkja" style="object-fit:contain;object-position:center;background:#f2efe8" loading="eager" fetchpriority="high">
 </div>
 <div class="hero-copy">
-<div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 120 104" role="img" xmlns="http://www.w3.org/2000/svg"><circle cx="60" cy="49" r="45" fill="none" stroke="currentColor" stroke-width="1" opacity=".28"/><circle cx="60" cy="49" r="39" fill="none" stroke="currentColor" stroke-width=".7" opacity=".22"/><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M60 13v68M36 29h48M60 13l-5 8h10z" stroke-width="2.8"/><path d="M36 29 20 61m16-32 16 32M20 61h32c-2 9-8 14-16 14S22 70 20 61Zm48-32 16 32m-16-32 16 32m-16 0h32c-2 9-8 14-16 14s-14-5-16-14ZM60 81H39m21 0h21M35 88h50" stroke-width="2.2"/><path d="M60 7v6M29 29h14M77 29h14" stroke-width="1.5" opacity=".8"/></g><path d="M60 8 56 14h8z" fill="currentColor"/><circle cx="60" cy="29" r="2.4" fill="currentColor"/></svg></div>
+<div class="hero-emblem" aria-hidden="true"><svg viewBox="0 0 120 100" role="img" xmlns="http://www.w3.org/2000/svg"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="60" cy="47" r="43" stroke-width=".8" opacity=".2"/><path d="M60 12v69M39 27h42M60 12l-5 8h10M45 81h30M38 88h44" stroke-width="2.4"/><path d="M39 27 22 59m17-32 17 32M81 27 64 59m17-32 17 32" stroke-width="1.8"/><path d="M18 59h38c-2.4 10-9.2 15-19 15S20.4 69 18 59Zm46 0h38c-2.4 10-9.2 15-19 15S66.4 69 64 59Z" stroke-width="2.2"/><path d="M52 20h16" stroke-width="1.4" opacity=".7"/></g><path d="M60 7 55 15h10Z" fill="currentColor"/><circle cx="60" cy="27" r="2.5" fill="currentColor"/></svg></div>
 <div class="eyebrow">AVOKATE · NDËRMJETËSE E LICENCUAR</div>
 <h1 class="hero-name">SUELA SULKJA</h1>
 <div class="hero-profession" data-i18n="role">Avokate & Ndërmjetëse e Licencuar</div>
