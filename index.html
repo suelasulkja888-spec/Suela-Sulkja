@@ -161,7 +161,22 @@ select{border-radius:3px}
 @media(max-width:850px){.hero-reference .hero-inner{grid-template-columns:minmax(0,1fr);gap:26px;padding:38px 24px 0}.hero-reference .hero-photo{grid-row:1;width:min(390px,82vw);justify-self:center}.hero-reference .hero-copy{grid-row:2;max-width:680px;margin:auto;padding-bottom:30px}.hero-reference .hero-name{font-size:clamp(44px,9vw,70px)}.hero-reference .hero-ribbon{grid-row:3}}
 @media(max-width:520px){.hero-reference .hero-inner{padding:28px 17px 0;gap:20px}.hero-reference .hero-photo{width:min(330px,88vw)}.hero-emblem{width:60px;height:54px;margin-bottom:8px}.hero-reference .eyebrow{font-size:9px;letter-spacing:2px}.hero-reference .hero-name{font-size:clamp(39px,11vw,56px)}.hero-profession{font-size:12px;letter-spacing:1px}.hero-reference .hero-tagline{font-size:17px;margin:13px auto}.hero-services{gap:10px}.hero-services li{grid-template-columns:32px minmax(0,1fr);gap:9px}.service-symbol{font-size:24px}.hero-services strong{font-size:14px}.hero-services small{font-size:11px}.hero-reference .cta{width:100%;font-size:10px;padding:13px 10px}.hero-ribbon{gap:8px;padding:14px 5px 17px;font-size:10px;letter-spacing:.6px}}
 
-\n/* Small, restrained refinements: visible contacts and full original portrait */\n.top-contact{max-width:1240px;margin:0 auto;padding:9px 28px;display:flex;justify-content:flex-end;gap:26px;flex-wrap:wrap;border-bottom:1px solid rgba(200,169,107,.22)}\n.top-contact a{display:inline-flex;gap:8px;align-items:center;text-decoration:none;color:#e9edf2;font:11px Arial,sans-serif;letter-spacing:.3px}\n.top-contact a span{color:var(--gold);font-size:9px;letter-spacing:1.2px;font-weight:700}\n.top-contact a:hover{color:var(--gold)}\n.hero-reference .hero-photo{width:min(100%,510px)}\n.hero-reference .brand-art{aspect-ratio:4/3;background:#f2efe8}\n.hero-reference .brand-art .role-image{width:100%;height:100%;object-fit:contain;object-position:center;background:#f2efe8}\n@media(max-width:760px){.top-contact{justify-content:center;gap:10px 18px;padding:9px 12px}.top-contact a{font-size:10px}.hero-reference .hero-photo{width:min(100%,520px)}}\n@media(max-width:420px){.top-contact a{font-size:9px;gap:5px}.top-contact a span{font-size:8px}}\n</style>
+\n/* Small, restrained refinements: visible contacts and full original portrait */\n.top-contact{max-width:1240px;margin:0 auto;padding:9px 28px;display:flex;justify-content:flex-end;gap:26px;flex-wrap:wrap;border-bottom:1px solid rgba(200,169,107,.22)}\n.top-contact a{display:inline-flex;gap:8px;align-items:center;text-decoration:none;color:#e9edf2;font:11px Arial,sans-serif;letter-spacing:.3px}\n.top-contact a span{color:var(--gold);font-size:9px;letter-spacing:1.2px;font-weight:700}\n.top-contact a:hover{color:var(--gold)}\n.hero-reference .hero-photo{width:min(100%,510px)}\n.hero-reference .brand-art{aspect-ratio:4/3;background:#f2efe8}\n.hero-reference .brand-art .role-image{width:100%;height:100%;object-fit:contain;object-position:center;background:#f2efe8}\n@media(max-width:760px){.top-contact{justify-content:center;gap:10px 18px;padding:9px 12px}.top-contact a{font-size:10px}.hero-reference .hero-photo{width:min(100%,520px)}}\n@media(max-width:420px){.top-contact a{font-size:9px;gap:5px}.top-contact a span{font-size:8px}}
+
+/* Refined hero proportions */
+.hero-reference .hero-photo{width:min(100%,590px)}
+.hero-reference .brand-art{aspect-ratio:4/3}
+.hero-reference .brand-art .role-image{width:100%;height:100%;object-fit:contain;object-position:center}
+.hero-reference .hero-emblem{width:100px;height:88px;margin:0 auto 12px}
+@media(max-width:850px){
+ .hero-reference .hero-photo{width:min(100%,560px)}
+ .hero-reference .hero-emblem{width:88px;height:78px}
+}
+@media(max-width:520px){
+ .hero-reference .hero-photo{width:min(100%,92vw)}
+ .hero-reference .hero-emblem{width:78px;height:68px;margin-bottom:9px}
+}
+\n</style>
 </head>
 <body>
 <div class="reading-progress" aria-hidden="true"><span id="readingProgressBar"></span></div>
