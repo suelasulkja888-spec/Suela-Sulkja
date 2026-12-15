@@ -176,7 +176,19 @@ select{border-radius:3px}
  .hero-reference .hero-photo{width:min(100%,92vw)}
  .hero-reference .hero-emblem{width:78px;height:68px;margin-bottom:9px}
 }
-\n</style>
+\n
+/* Portrait alignment: preserve the complete original photograph */
+.hero-reference .hero-inner{grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;padding:54px 38px}
+.hero-reference .hero-photo{width:min(100%,520px);justify-self:center;align-self:center;margin:0 auto}
+.hero-reference .brand-art{aspect-ratio:4/3;overflow:hidden}
+.hero-reference .brand-art .role-image{width:100%;height:100%;object-fit:contain;object-position:center center}
+@media(max-width:760px){
+ .hero-reference .hero-inner{grid-template-columns:1fr;gap:26px;padding:48px 24px 36px}
+ .hero-reference .hero-photo{width:min(100%,520px);justify-self:center;align-self:center}
+ .hero-reference .brand-art{aspect-ratio:4/3}
+}
+
+</style>
 </head>
 <body>
 <div class="reading-progress" aria-hidden="true"><span id="readingProgressBar"></span></div>
